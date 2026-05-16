@@ -100,7 +100,7 @@ The Support Vector Classifier successfully learns the patterns from the customer
 ## Repository Structure
 
 ```text
-├── Loan_Eligibility_prediction_using_Machine_Learning_Models_in_Python.ipynb   # Main Jupyter Notebook
+├── Loan_Eligibility_Prediction.ipynb   # Main Jupyter Notebook
 ├── loan_data.csv           # Original Dataset
 ├── plot_0.png - plot_5.png # Exported Visualizations
 └── README.md               # Project Documentation
